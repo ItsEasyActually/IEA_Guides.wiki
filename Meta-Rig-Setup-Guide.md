@@ -1,6 +1,6 @@
 # Quick Guide for Meta Rig Development
 
-This will be written using the new addon as a basis as it makes the process a bit easier, plus it's the intended future of modding. This also uses the Retargetting Addon, found [here](https:/github.com/Mwni/blender-animation-retargeting)
+This will be written using the new addon as a basis as it makes the process a bit easier, plus it's the intended future of modding. This also uses the Retargetting Addon, found [here](https://github.com/Mwni/blender-animation-retargeting)
 
 ## Step 1 - Initial Setup
 Import the object you want to use. You can import as Armature or not, either way you'll need to convert it to an armature before you can start animating if starting from an Adventure or Basic model. I also recommend running the `Correct Armature Visuals` utility before making any changes. I like to keep all of the checkboxes ticked as it makes sorting much simpler.
