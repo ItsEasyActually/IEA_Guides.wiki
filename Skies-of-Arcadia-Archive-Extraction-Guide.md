@@ -55,6 +55,10 @@ This batch script will help make things easier to do mass archive extraction. Fi
 
 An example would look like this: `set tool="D:\Modding\SA Tools\bin\ArchiveTool.exe`
 
+You will also be prompted to provide a folder. Be sure to have your folder in quotation marks to ensure the path is read correctly. It would look like this: `Folder: "D:\Games\SoA\Dreamcast\field"`
+
+There will be one last prompt asking if this is a recursive search. You must provide `Y` if you want to perform a recursive search. Any other input will be disregarded and only a single folder scan will be performed.
+
 ### AMLD Importer
 This is very straight forward. Simply open up Blender, go to Edit>Preferences. Go to your Addons and press the Install Addon. Select this zip archive, and then enable the addon and save your preferences.
 
