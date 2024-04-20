@@ -1,5 +1,3 @@
-# Skies of Arcadia Archive Extraction Guide
-
 This guide serves to explain how to extract content from MLD Archives from both Skies of Arcadia (Dreamcast) and Skies of Arcadia: Legends (Gamecube).
 
 This guide will not go over how to extract game image contents. It is strictly for going over the use of the ArchiveTool (from the **SA Tools**, using the **Helper Tools**, and how to import the extracted content into Blender.
