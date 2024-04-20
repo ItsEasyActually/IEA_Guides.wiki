@@ -8,4 +8,4 @@ Below are links to all of the guides that exist on this wiki currently.
 [Meta Rig for SA Models](Meta-Rig-Setup-Guide)
 
 ## Other Guides
-[Skies of Arcadia Ripping](Skies-of-Arcadia-Archive-Extraction-Guide
+[Skies of Arcadia Ripping](Skies-of-Arcadia-Archive-Extraction-Guide)
