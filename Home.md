@@ -4,4 +4,8 @@ Some guides here may be temporary or early drafts. I will always try to provide 
 
 Below are links to all of the guides that exist on this wiki currently.
 
+## Sonic Adventure Guides
 [Meta Rig for SA Models](Meta-Rig-Setup-Guide)
+
+## Other Guides
+[Skies of Arcadia Ripping](SoA-Extract-Guide)
