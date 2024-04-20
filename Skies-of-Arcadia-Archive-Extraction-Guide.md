@@ -92,4 +92,6 @@ A side note, at this time the BlenderSAIO addon does not import Shape Motions wi
 
 ___
 ## Closing Remarks
-I have done as much testing as I'm able to at this time. All archives I've tested have extracted correctly. The ArchiveTool does not support rebuilding MLD Archives at this time, so unfortunately extraction is all that's possible at this time. 
+I have done as much testing as I'm able to at this time. All archives I've tested have extracted correctly. The ArchiveTool does not support rebuilding MLD Archives at this time, so unfortunately extraction is all that's possible at this time.
+
+Additionally, if exporting to anything outside of Blender, you will need to go to the `SAIO Scene` tab, open the `Settings` panel, and tick `Use Principled BSDF` before exporting. Blender currently is either bugged or there's some other issues going on that prevent FBX exports from properly retaining textures. GLTF does not have this issue.
